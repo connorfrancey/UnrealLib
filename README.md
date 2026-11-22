@@ -3,13 +3,6 @@
 A native C++20 library for reading Unreal Engine 3 packages, ported from the behaviour of
 [UELib](https://github.com/EliotVU/Unreal-Library) (C#). The first target is **Mirror's Edge (2008), PC**.
 
-> **Status: milestones M0–M9 done.** Package summaries, compression,
-> name/import/export/depends tables, game profiles, structural validation, cross-package import resolution, UObject
-> headers, tagged script properties, reflection objects, UnrealScript bytecode decoding and class decompilation, asset
-> extraction, package rewriting and T3D level export/import are implemented and verified against all 2,426 packages of the
-> Mirror's Edge PC release; the tables also against upstream UELib (differential tests). See
-> [docs/development.md](docs/development.md#milestones).
-
 ## Features
 
 * Bounds-checked binary serialization (`BinaryReader`/`BinaryWriter`, bit streams, CompactIndex, FString with
